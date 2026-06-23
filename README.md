@@ -256,5 +256,5 @@ $MAX_BYTES = 100 * 1024 * 1024;
 
 This project is released as open-source software.
 
-Built for simplicity.
-Designed for reliability.
+Built with precision.  
+Designed with restraint.
